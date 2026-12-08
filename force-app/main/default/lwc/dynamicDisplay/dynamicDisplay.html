@@ -1,0 +1,14 @@
+<template>
+    <template lwc:if={errorMessage}>
+        <p class="slds-text-color_error">Error: {errorMessage}</p>
+    </template>
+    
+    <template lwc:elseif={displayValue}>
+        <lightning-input type="text" label={displayLabel} value={displayValue} disabled></lightning-input>
+
+    </template>
+
+    <template lwc:else>
+        <lightning-input type="text" label={displayLabel} value={displayValue} disabled></lightning-input>
+    </template>
+</template>

@@ -1,0 +1,32 @@
+<template>
+    <lightning-card title={cardTitle} icon-name={cardIcon}>
+        <div class="slds-p-around_medium">
+            <template lwc:if={isLoading}>
+                <lightning-spinner alternative-text="Loading..." size="small"></lightning-spinner>
+            </template>
+
+            <!-- Combobox 1: Group (Queue) -->
+            <lightning-combobox name="parentDropdown" label={parentDropdownLabel} placeholder={parentPlaceholder}
+                value={selectedParentId} options={parentOptions} onchange={handleParentChange} required={isRequired}
+                class="slds-m-bottom_small">
+            </lightning-combobox>
+
+            <!-- Combobox 2: User -->
+            <lightning-combobox name="childDropdown" label={childDropdownLabel} placeholder={childPlaceholder}
+                value={selectedChildId} options={childOptions} onchange={handleChildChange} disabled={isChildDisabled}>
+            </lightning-combobox>
+
+            <template lwc:if={hasNoChildren}>
+                <p class="slds-text-color_weak slds-text-body_small slds-m-top_x-small">
+                    No active users found in this Queue.
+                </p>
+            </template>
+
+            <!-- Save / Assign Button -->
+            <div class="slds-m-top_medium slds-text-align_right">
+                <lightning-button variant="brand" label="Assign" disabled={isSaveDisabled} onclick={handleSave}>
+                </lightning-button>
+            </div>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>ActionDetail</name>
+        <label>Action Detail</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>EI – Reporting Issue-01tWA00000HIgtRYAT</actionName>
+        <actionType>createSvcRequest</actionType>
+        <connector>
+            <targetReference>Confirmation_Screen</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>Incorrect_Info_Type</name>
+            <value>
+                <elementReference>Incorrect_Info_Type</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Last_Seen_Date</name>
+            <value>
+                <elementReference>DateFormula_Last_Seen_Date</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Previously_Available</name>
+            <value>
+                <elementReference>Previously_Available</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Affected_System</name>
+            <value>
+                <elementReference>Affected_System</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Report_Showing_Instead</name>
+            <value>
+                <elementReference>Report_Showing_Instead</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Missing_Where</name>
+            <value>
+                <elementReference>Missing_Where</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>ReportedById</name>
+            <value>
+                <elementReference>ReportedById</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Expected_Result</name>
+            <value>
+                <elementReference>Expected_Result</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>What_happened</name>
+            <value>
+                <elementReference>What_happened</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Missing_What</name>
+            <value>
+                <elementReference>Missing_What</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Issue_Type</name>
+            <value>
+                <elementReference>Issue_Type</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Subject</name>
+            <value>
+                <elementReference>Subject</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>EI – Reporting Issue-01tWA00000HIgtRYAT</nameSegment>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <choices>
+        <name>Choice_A_report_or_feature_isn_t_working_Issue_Type</name>
+        <choiceText>A report or feature isn&apos;t working</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>A report or feature isn&apos;t working</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Business_application_Missing_Where</name>
+        <choiceText>Business application</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Business application</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Columns_or_fields_Missing_What</name>
+        <choiceText>Columns or fields</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Columns or fields</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Comparison_between_groups_or_time_periods_Incorrect_Info_Type</name>
+        <choiceText>Comparison between groups or time periods</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Comparison between groups or time periods</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Count_or_total_Incorrect_Info_Type</name>
+        <choiceText>Count or total</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Count or total</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Data_extract_or_file_Missing_Where</name>
+        <choiceText>Data extract or file</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Data extract or file</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Dates_or_reporting_periods_Missing_What</name>
+        <choiceText>Dates or reporting periods</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Dates or reporting periods</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Financial_amount_Incorrect_Info_Type</name>
+        <choiceText>Financial amount</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Financial amount</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Individual_student_or_record_information_Incorrect_Info_Type</name>
+        <choiceText>Individual student or record information</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Individual student or record information</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Information_is_incorrect_Issue_Type</name>
+        <choiceText>Information is incorrect</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Information is incorrect</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Information_is_missing_Issue_Type</name>
+        <choiceText>Information is missing</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Information is missing</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Information_is_outdated_or_not_refreshing_Issue_Type</name>
+        <choiceText>Information is outdated or not refreshing</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Information is outdated or not refreshing</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Metrics_or_calculations_Missing_What</name>
+        <choiceText>Metrics or calculations</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Metrics or calculations</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_No_it_has_never_been_available_Previously_Available</name>
+        <choiceText>No, it has never been available</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>No, it has never been available</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Not_sure_Missing_Where</name>
+        <choiceText>Not sure</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Not sure</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Numbers_or_information_appear_incorrect_Issue_Type</name>
+        <choiceText>Numbers or information appear incorrect</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Numbers or information appear incorrect</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Other_Incorrect_Info_Type</name>
+        <choiceText>Other</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Other</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Other_Missing_What</name>
+        <choiceText>Other</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Other</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Other_Missing_Where</name>
+        <choiceText>Other</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Other</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Percentage_or_rate_Incorrect_Info_Type</name>
+        <choiceText>Percentage or rate</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Percentage or rate</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Programs_or_campuses_Missing_What</name>
+        <choiceText>Programs or campuses</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Programs or campuses</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Report_or_dashboard_Missing_Where</name>
+        <choiceText>Report or dashboard</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Report or dashboard</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Students_or_individual_records_Missing_What</name>
+        <choiceText>Students or individual records</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Students or individual records</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Yes_it_was_available_before_Previously_Available</name>
+        <choiceText>Yes, it was available before</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Yes, it was available before</stringValue>
+        </value>
+    </choices>
+    <description>Report incorrect, missing, outdated or broken reports, dashboards or data products. Creates a Case and an EIPM Jira work item.</description>
+    <ends>
+        <name>END_ELEMENT_2</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <environments>Default</environments>
+    <formulas>
+        <name>DateFormula_Last_Seen_Date</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!Last_Seen_Date}), &quot;&quot;, TEXT(YEAR({!Last_Seen_Date})) &amp; &quot;-&quot; &amp; LPAD(TEXT(MONTH({!Last_Seen_Date})), 2, &quot;0&quot;) &amp; &quot;-&quot; &amp; LPAD(TEXT(DAY({!Last_Seen_Date})), 2, &quot;0&quot;))</expression>
+    </formulas>
+    <interviewLabel>EI_ReportingIssue</interviewLabel>
+    <label>EI_ReportingIssue</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <screens>
+        <name>Confirmation_Screen</name>
+        <label>Confirmation</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>END_ELEMENT_2</targetReference>
+        </connector>
+        <fields>
+            <name>ConfirmationScreenResult</name>
+            <fieldText>ServiceRequest created successfully with ID : &lt;a href=&apos;/{!ActionDetail.svcRequestCreationResult.serviceRequestDetails.anchorEntityId}&apos; target=&apos;_blank&apos;&gt;{!ActionDetail.svcRequestCreationResult.serviceRequestDetails.anchorEntityNumber}&lt;/a&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <helpText>Confirmation</helpText>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <screens>
+        <name>Default_Section</name>
+        <label>Default Section</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>ActionDetail</targetReference>
+        </connector>
+        <fields>
+            <name>ReportedById</name>
+            <dataType>String</dataType>
+            <fieldText>Reported By ID</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!ReportedById}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Subject</name>
+            <dataType>String</dataType>
+            <fieldText>Subject</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Subject}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Affected_System</name>
+            <dataType>String</dataType>
+            <fieldText>Affected System</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Affected_System}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Issue_Type</name>
+            <choiceReferences>Choice_Numbers_or_information_appear_incorrect_Issue_Type</choiceReferences>
+            <choiceReferences>Choice_Information_is_incorrect_Issue_Type</choiceReferences>
+            <choiceReferences>Choice_Information_is_missing_Issue_Type</choiceReferences>
+            <choiceReferences>Choice_A_report_or_feature_isn_t_working_Issue_Type</choiceReferences>
+            <choiceReferences>Choice_Information_is_outdated_or_not_refreshing_Issue_Type</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Issue Type</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>What_happened</name>
+            <dataType>String</dataType>
+            <fieldText>What happened</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!What_happened}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Expected_Result</name>
+            <dataType>String</dataType>
+            <fieldText>Expected Result</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Expected_Result}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Incorrect_Info_Type</name>
+            <choiceReferences>Choice_Count_or_total_Incorrect_Info_Type</choiceReferences>
+            <choiceReferences>Choice_Percentage_or_rate_Incorrect_Info_Type</choiceReferences>
+            <choiceReferences>Choice_Individual_student_or_record_information_Incorrect_Info_Type</choiceReferences>
+            <choiceReferences>Choice_Comparison_between_groups_or_time_periods_Incorrect_Info_Type</choiceReferences>
+            <choiceReferences>Choice_Financial_amount_Incorrect_Info_Type</choiceReferences>
+            <choiceReferences>Choice_Other_Incorrect_Info_Type</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Incorrect Info Type</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Issue_Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <stringValue>Numbers or information appear incorrect</stringValue>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>Issue_Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <stringValue>Information is incorrect</stringValue>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Report_Showing_Instead</name>
+            <dataType>String</dataType>
+            <fieldText>Report Showing Instead</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Report_Showing_Instead}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Missing_Where</name>
+            <choiceReferences>Choice_Report_or_dashboard_Missing_Where</choiceReferences>
+            <choiceReferences>Choice_Data_extract_or_file_Missing_Where</choiceReferences>
+            <choiceReferences>Choice_Business_application_Missing_Where</choiceReferences>
+            <choiceReferences>Choice_Not_sure_Missing_Where</choiceReferences>
+            <choiceReferences>Choice_Other_Missing_Where</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Missing Where</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Issue_Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <stringValue>Information is missing</stringValue>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Missing_What</name>
+            <choiceReferences>Choice_Students_or_individual_records_Missing_What</choiceReferences>
+            <choiceReferences>Choice_Programs_or_campuses_Missing_What</choiceReferences>
+            <choiceReferences>Choice_Dates_or_reporting_periods_Missing_What</choiceReferences>
+            <choiceReferences>Choice_Metrics_or_calculations_Missing_What</choiceReferences>
+            <choiceReferences>Choice_Columns_or_fields_Missing_What</choiceReferences>
+            <choiceReferences>Choice_Other_Missing_What</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Missing What</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Issue_Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <stringValue>Information is missing</stringValue>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Previously_Available</name>
+            <choiceReferences>Choice_Yes_it_was_available_before_Previously_Available</choiceReferences>
+            <choiceReferences>Choice_No_it_has_never_been_available_Previously_Available</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Previously Available</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Issue_Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <stringValue>Information is missing</stringValue>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Last_Seen_Date</name>
+            <dataType>Date</dataType>
+            <fieldText>Last Seen Date</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Issue_Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <stringValue>Information is missing</stringValue>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <helpText>Default Section</helpText>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Default_Section</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+</Flow>

@@ -1,0 +1,14 @@
+.section-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d8dde6;
+}
+
+lightning-input,
+lightning-combobox,
+lightning-textarea {
+    margin-bottom: 15px;
+}

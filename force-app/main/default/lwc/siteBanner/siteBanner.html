@@ -1,0 +1,35 @@
+<template>
+    <template lwc:if={showBanner}>
+        <div class={bannerClass} style={bannerStyle} role="alert" aria-live="polite">
+            <span class="site-banner__accent-bar"></span>
+            <div class="site-banner__content">
+                <span class="site-banner__badge">
+                    <lightning-icon
+                        icon-name={iconName}
+                        size="small"
+                        variant="inverse"
+                        class="site-banner__icon"
+                        alternative-text="Banner icon">
+                    </lightning-icon>
+                </span>
+                <div class="site-banner__text">
+                    <template lwc:if={banner.Banner_Header__c}>
+                        <h2 class="site-banner__header">{banner.Banner_Header__c}</h2>
+                    </template>
+                    <template lwc:if={banner.Banner_Description__c}>
+                        <p class="site-banner__description" title={banner.Banner_Description__c}>{banner.Banner_Description__c}</p>
+                    </template>
+                </div>
+                <template lwc:if={showButton}>
+                    <a
+                        href={banner.Banner_Button_URL__c}
+                        class="site-banner__button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        {banner.Banner_Button_Label__c}
+                    </a>
+                </template>
+            </div>
+        </div>
+    </template>
+</template>

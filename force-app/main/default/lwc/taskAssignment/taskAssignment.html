@@ -1,0 +1,30 @@
+<template>
+    <div class="slds-p-around_medium">
+        <lightning-combobox
+            name="queue"
+            label="Select Queue"
+            value={selectedQueueId}
+            placeholder="Select Queue"
+            options={queueOptions}
+            onchange={handleQueueChange}>
+        </lightning-combobox>
+
+        <template if:true={showUsers}>
+            <lightning-combobox
+                name="user"
+                label="Select User"
+                value={selectedUserId}
+                placeholder="Select User"
+                options={userOptions}
+                onchange={handleUserChange}
+                class="slds-m-top_medium">
+            </lightning-combobox>
+        </template>
+
+        <template if:true={message}>
+            <div class="slds-m-top_small slds-text-color_error">
+                {message}
+            </div>
+        </template>
+    </div>
+</template>

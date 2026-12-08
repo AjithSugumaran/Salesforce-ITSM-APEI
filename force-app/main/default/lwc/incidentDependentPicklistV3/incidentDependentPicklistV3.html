@@ -1,0 +1,18 @@
+<template>
+    <lightning-record-edit-form object-api-name="Incident">
+        <lightning-input-field
+            field-name="Educational_Unit_Impacted__c"
+            onchange={handleEducationalUnitChange}>
+        </lightning-input-field>
+
+        <lightning-input-field
+            field-name="Category__c"
+            onchange={handleCategoryChange}>
+        </lightning-input-field>
+
+        <lightning-input-field
+            field-name="Subcategory__c"
+            onchange={handleSubcategoryChange}>
+        </lightning-input-field>
+    </lightning-record-edit-form>
+</template>

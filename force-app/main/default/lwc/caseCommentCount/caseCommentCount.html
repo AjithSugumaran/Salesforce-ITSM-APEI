@@ -1,0 +1,18 @@
+<template>
+    <div class="comment-count-wrapper">
+        <template lwc:if={hasError}>
+            <p class="slds-text-color_error">{errorMessage}</p>
+        </template>
+        <template lwc:else>
+            <div class="comment-count-badge">
+                <lightning-icon
+                    icon-name="utility:comments"
+                    alternative-text="Comments"
+                    size="x-small"
+                    class="comment-count-icon">
+                </lightning-icon>
+                <span class="comment-count-label">{countLabel}</span>
+            </div>
+        </template>
+    </div>
+</template>

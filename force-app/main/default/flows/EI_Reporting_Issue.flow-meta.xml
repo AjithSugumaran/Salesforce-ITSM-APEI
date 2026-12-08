@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>ActionDetail</name>
+        <label>Action Detail</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>01tWA00000HIg5RNotFound</actionName>
+        <actionType>createSvcRequest</actionType>
+        <connector>
+            <targetReference>Confirmation_Screen</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>ReportedById</name>
+            <value>
+                <elementReference>ReportedById</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Subject</name>
+            <value>
+                <elementReference>Subject</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Affected_System</name>
+            <value>
+                <elementReference>Affected_System</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Issue_Type</name>
+            <value>
+                <elementReference>Issue_Type</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>What_Happened</name>
+            <value>
+                <elementReference>What_Happened1</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Expected_Result</name>
+            <value>
+                <elementReference>Expected_Result1</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <choices>
+        <name>Choice_A_report_or_feature_isn_t_working_Issue_Type</name>
+        <choiceText>A report or feature isn&apos;t working</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>A report or feature isn&apos;t working</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Information_is_incorrect_Issue_Type</name>
+        <choiceText>Information is incorrect</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Information is incorrect</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Information_is_missing_Issue_Type</name>
+        <choiceText>Information is missing</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Information is missing</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Information_is_outdated_or_not_refreshing_Issue_Type</name>
+        <choiceText>Information is outdated or not refreshing</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Information is outdated or not refreshing</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Numbers_or_information_appear_incorrect_Issue_Type</name>
+        <choiceText>Numbers or information appear incorrect</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Numbers or information appear incorrect</stringValue>
+        </value>
+    </choices>
+    <description>Report incorrect, missing, outdated or broken reports, dashboards or data products. Creates a Case and an EIPM Jira work item</description>
+    <ends>
+        <name>END_ELEMENT_2</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <environments>Default</environments>
+    <interviewLabel>EI_Reporting_Issue</interviewLabel>
+    <label>EI_Reporting_Issue</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <screens>
+        <name>Confirmation_Screen</name>
+        <label>Confirmation</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>END_ELEMENT_2</targetReference>
+        </connector>
+        <fields>
+            <name>ConfirmationScreenResult</name>
+            <fieldText>ServiceRequest created successfully with ID : &lt;a href=&apos;/{!ActionDetail.svcRequestCreationResult.serviceRequestDetails.anchorEntityId}&apos; target=&apos;_blank&apos;&gt;{!ActionDetail.svcRequestCreationResult.serviceRequestDetails.anchorEntityNumber}&lt;/a&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <helpText>Confirmation</helpText>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <screens>
+        <name>Default_Section</name>
+        <label>Default Section</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>ActionDetail</targetReference>
+        </connector>
+        <fields>
+            <name>ReportedById</name>
+            <dataType>String</dataType>
+            <fieldText>Reported By ID</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!ReportedById}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Subject</name>
+            <dataType>String</dataType>
+            <fieldText>Subject</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Subject}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Affected_System</name>
+            <dataType>String</dataType>
+            <fieldText>Affected System</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Affected_System}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Issue_Type</name>
+            <choiceReferences>Choice_Numbers_or_information_appear_incorrect_Issue_Type</choiceReferences>
+            <choiceReferences>Choice_Information_is_incorrect_Issue_Type</choiceReferences>
+            <choiceReferences>Choice_Information_is_missing_Issue_Type</choiceReferences>
+            <choiceReferences>Choice_A_report_or_feature_isn_t_working_Issue_Type</choiceReferences>
+            <choiceReferences>Choice_Information_is_outdated_or_not_refreshing_Issue_Type</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Issue Type</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>What_Happened1</name>
+            <fieldText>What Happened</fieldText>
+            <fieldType>LargeTextArea</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Expected_Result1</name>
+            <fieldText>Expected Result</fieldText>
+            <fieldType>LargeTextArea</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <helpText>Default Section</helpText>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Default_Section</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+</Flow>

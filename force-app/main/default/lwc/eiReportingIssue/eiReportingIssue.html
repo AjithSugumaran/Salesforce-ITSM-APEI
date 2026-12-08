@@ -1,0 +1,290 @@
+<template>
+    <lightning-card title="EI – Reporting Issue"
+                    icon-name="standard:case">
+
+        <div class="slds-p-around_medium">
+
+            <!-- REQUEST INFORMATION -->
+
+            <h2 class="section-title">Request Information</h2>
+
+            <lightning-input
+                label="Which report, dashboard, data product, or system is affected?"
+                name="reportName"
+                required
+                value={formData.reportName}
+                onchange={handleChange}>
+            </lightning-input>
+
+            <lightning-combobox
+                label="What isn't working as expected?"
+                name="issueType"
+                value={formData.issueType}
+                options={issueTypeOptions}
+                required
+                onchange={handleIssueTypeChange}>
+            </lightning-combobox>
+
+            <lightning-textarea
+                label="What happened?"
+                name="whatHappened"
+                required
+                onchange={handleChange}>
+            </lightning-textarea>
+
+            <lightning-textarea
+                label="What did you expect to happen?"
+                name="expectedResult"
+                required
+                onchange={handleChange}>
+            </lightning-textarea>
+
+            <p class="slds-m-top_medium">
+                Attach a screenshot, spreadsheet, or other example.
+                Do not include sensitive student information unless
+                the approved secure process permits it.
+            </p>
+
+            <!-- CONDITIONAL INCORRECT INFORMATION -->
+
+            <template if:true={showIncorrectInformation}>
+
+                <h2 class="section-title">
+                    Incorrect Information
+                </h2>
+
+                <lightning-combobox
+                    label="What information appears incorrect?"
+                    name="incorrectInformation"
+                    options={incorrectOptions}
+                    required
+                    onchange={handleChange}>
+                </lightning-combobox>
+
+                <lightning-textarea
+                    label="What is the report showing instead?"
+                    name="reportShowing"
+                    required
+                    onchange={handleChange}>
+                </lightning-textarea>
+
+            </template>
+
+            <!-- MISSING INFORMATION -->
+
+            <template if:true={showMissingInformation}>
+
+                <h2 class="section-title">
+                    Missing Information
+                </h2>
+
+                <lightning-combobox
+                    label="Where is the information missing?"
+                    name="missingLocation"
+                    options={missingLocationOptions}
+                    required
+                    onchange={handleChange}>
+                </lightning-combobox>
+
+                <lightning-combobox
+                    label="What information is missing?"
+                    name="missingInformation"
+                    options={missingInformationOptions}
+                    required
+                    onchange={handleChange}>
+                </lightning-combobox>
+
+                <lightning-combobox
+                    label="Was this information previously available?"
+                    name="previouslyAvailable"
+                    options={previouslyAvailableOptions}
+                    required
+                    onchange={handleChange}>
+                </lightning-combobox>
+
+                <lightning-input
+                    type="date"
+                    label="When did you last see the information?"
+                    name="lastSeenDate"
+                    onchange={handleChange}>
+                </lightning-input>
+
+            </template>
+
+            <!-- FEATURE NOT WORKING -->
+
+            <template if:true={showFeatureNotWorking}>
+
+                <h2 class="section-title">
+                    Report or Feature Not Working
+                </h2>
+
+                <lightning-combobox
+                    label="What happens when you try to use it?"
+                    name="featureError"
+                    options={featureOptions}
+                    required
+                    onchange={handleFeatureErrorChange}>
+                </lightning-combobox>
+
+                <lightning-textarea
+                    label="What were you trying to do when the problem occurred?"
+                    name="attemptedAction"
+                    required
+                    onchange={handleChange}>
+                </lightning-textarea>
+
+                <lightning-combobox
+                    label="How often does this happen?"
+                    name="frequency"
+                    options={frequencyOptions}
+                    required
+                    onchange={handleChange}>
+                </lightning-combobox>
+
+                <template if:true={showErrorMessage}>
+
+                    <lightning-textarea
+                        label="Error Message"
+                        name="errorMessage"
+                        required
+                        onchange={handleChange}>
+                    </lightning-textarea>
+
+                </template>
+
+            </template>
+
+            <!-- OUTDATED INFORMATION -->
+
+            <template if:true={showOutdatedInformation}>
+
+                <h2 class="section-title">
+                    Outdated Information or Refresh Failure
+                </h2>
+
+                <lightning-combobox
+                    label="What information appears outdated?"
+                    name="outdatedInformation"
+                    options={outdatedOptions}
+                    required
+                    onchange={handleChange}>
+                </lightning-combobox>
+
+                <lightning-input
+                    type="date"
+                    label="What is the latest date you see?"
+                    name="latestDate"
+                    required
+                    onchange={handleChange}>
+                </lightning-input>
+
+                <lightning-combobox
+                    label="When did you expect the information to update?"
+                    name="expectedUpdate"
+                    options={expectedUpdateOptions}
+                    required
+                    onchange={handleChange}>
+                </lightning-combobox>
+
+            </template>
+
+            <!-- IMPACT AND TIMING -->
+
+            <h2 class="section-title">Impact & Timing</h2>
+
+            <lightning-combobox
+                label="Who is affected?"
+                name="affectedAudience"
+                options={affectedOptions}
+                required
+                onchange={handleChange}>
+            </lightning-combobox>
+
+            <lightning-combobox
+                label="How is this problem affecting your work?"
+                name="workImpact"
+                options={workImpactOptions}
+                onchange={handleChange}>
+            </lightning-combobox>
+
+            <lightning-combobox
+                label="Is there another way to complete the work?"
+                name="alternativeWork"
+                options={alternativeOptions}
+                onchange={handleChange}>
+            </lightning-combobox>
+
+            <lightning-input
+                type="date"
+                label="When did you first notice the problem?"
+                name="firstNoticed"
+                onchange={handleChange}>
+            </lightning-input>
+
+            <lightning-combobox
+                label="Is this problem affecting a business deadline?"
+                name="businessDeadline"
+                options={yesNoOptions}
+                onchange={handleDeadlineChange}>
+            </lightning-combobox>
+
+            <!-- BUSINESS DEADLINE -->
+
+            <template if:true={showBusinessDeadline}>
+
+                <h2 class="section-title">
+                    Business Deadline
+                </h2>
+
+                <lightning-combobox
+                    label="What type of deadline is affected?"
+                    name="deadlineType"
+                    options={deadlineOptions}
+                    required
+                    onchange={handleChange}>
+                </lightning-combobox>
+
+                <lightning-input
+                    type="date"
+                    label="What is the deadline?"
+                    name="deadlineDate"
+                    required
+                    onchange={handleChange}>
+                </lightning-input>
+
+            </template>
+
+            <!-- BUSINESS CONTACT -->
+
+            <h2 class="section-title">Business Contact</h2>
+
+            <lightning-record-picker
+                label="Who can answer questions about this issue and confirm it's resolved?"
+                placeholder="Search Contact"
+                object-api-name="Contact"
+                onchange={handleContactChange}>
+            </lightning-record-picker>
+
+            <!-- SUBMISSION -->
+
+            <div class="slds-m-top_large">
+
+                <lightning-button
+                    label="Submit"
+                    variant="brand"
+                    onclick={handleSubmit}
+                    disabled={isLoading}>
+                </lightning-button>
+
+            </div>
+
+            <template if:true={isLoading}>
+                <lightning-spinner
+                    alternative-text="Submitting">
+                </lightning-spinner>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

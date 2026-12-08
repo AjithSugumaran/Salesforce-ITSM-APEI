@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>60.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Assignment_Changed</name>
+        <label>Assignment Changed</label>
+        <locationX>314</locationX>
+        <locationY>323</locationY>
+        <defaultConnector>
+            <targetReference>END_ELEMENT_5</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Group_Assigned</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AssignedGroup</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>END_ELEMENT_4</targetReference>
+            </connector>
+            <label>Group Assigned</label>
+        </rules>
+        <rules>
+            <name>User_Assigned</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AssignedUser</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>user_Condition</targetReference>
+            </connector>
+            <label>User Assigned</label>
+        </rules>
+    </decisions>
+    <ends>
+        <name>END_ELEMENT_4</name>
+        <locationX>50</locationX>
+        <locationY>431</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_5</name>
+        <locationX>578</locationX>
+        <locationY>431</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_6</name>
+        <locationX>314</locationX>
+        <locationY>539</locationY>
+    </ends>
+    <environments>Default</environments>
+    <formulas>
+        <name>InclInk</name>
+        <dataType>String</dataType>
+        <expression>LEFT($Api.Partner_Server_URL_590, FIND(&apos;/services&apos;, $Api.Partner_Server_URL_590)) 
+&amp; &quot;lightning/r/Incident/&quot; 
+&amp; {!$Record.Id} 
+&amp; &quot;/view&quot;</expression>
+    </formulas>
+    <interviewLabel>Email to Assignment {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Email to Assignment Group</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>user_Condition</name>
+        <label>user Condition</label>
+        <locationX>314</locationX>
+        <locationY>431</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>END_ELEMENT_6</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>UserRoleId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AssignedUser.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>User</object>
+        <sortField>Id</sortField>
+        <sortOrder>Asc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>188</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Assignment_Changed</targetReference>
+        </connector>
+        <filterFormula>OR(
+ISNEW(),
+{!$Record.AssignedGroupId} &lt;&gt; {!$Record__Prior.AssignedGroupId},
+{!$Record.AssignedUserId} &lt;&gt; {!$Record__Prior.AssignedUserId}
+)</filterFormula>
+        <object>Incident</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>EmailSubjectCreated</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;p&gt;&lt;span style=&quot;background-color: rgba(5, 21, 36, 0.06); font-size: 14px; font-family: &amp;quot;Atlassian Sans&amp;quot;, ui-sans-serif, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Ubuntu, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(41, 42, 46);&quot;&gt;New Incident Assigned to Queue – {!$Record.IncidentNumber}&lt;/span&gt;&lt;/p&gt;</text>
+    </textTemplates>
+    <textTemplates>
+        <name>GroupAssignmentEmail</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;p&gt;Hello Team,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;A new Incident has been assigned to your Assignment Group - {!$Record.AssignedGroupId} for review and resolution.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Incident Details&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Incident Number: {!$Record.IncidentNumber}&lt;/p&gt;&lt;p&gt;Subject: {!$Record.Description}&lt;/p&gt;&lt;p&gt;Priority: {!$Record.Priority}&lt;/p&gt;&lt;p&gt;Status: {!$Record.Status}&lt;/p&gt;&lt;p&gt;Requested For: {!$Record.AssignedUserId}&lt;/p&gt;&lt;p&gt;Link :&lt;a href=&quot;{!InclInk}&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;Salesforce Incident Link&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Please review the Incident and take the necessary action.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Thank you,&lt;/p&gt;&lt;p&gt;Support Team&lt;/p&gt;</text>
+    </textTemplates>
+    <textTemplates>
+        <name>IndividualAssignmentEmail</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;p&gt;New Incident Assigned – {!$Record.IncidentNumber}&lt;/p&gt;&lt;p&gt;Hello {!$Record.AssignedUserId}&lt;/p&gt;&lt;p&gt;An Incident has been assigned to you for review and resolution.&lt;/p&gt;&lt;p&gt;Incident Details&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Incident Number: {!$Record.IncidentNumber}&lt;/li&gt;&lt;li&gt;Subject: {!$Record.Description}&lt;/li&gt;&lt;li&gt;Priority: {!$Record.Priority}&lt;/li&gt;&lt;li&gt;Status: {Status}&lt;/li&gt;&lt;li&gt;Requested For: {!$Record.Requested_For__c}&lt;/li&gt;&lt;li&gt;Link: &lt;a href=&quot;{!InclInk}&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;Salesforce Incident Link&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Please review the Incident and take the necessary action.&lt;/p&gt;&lt;p&gt;Thank you,&lt;/p&gt;&lt;p&gt;Support Team&lt;/p&gt;</text>
+    </textTemplates>
+</Flow>

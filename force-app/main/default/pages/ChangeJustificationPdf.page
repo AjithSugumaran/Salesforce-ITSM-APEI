@@ -1,0 +1,40 @@
+<apex:page renderAs="pdf" showHeader="false" standardStylesheets="false">
+    <div style="font-family: Arial, sans-serif; font-size: 12px; color: #222;">
+ 
+        <h1 style="font-size: 16px; border-bottom: 1px solid #ccc; padding-bottom: 6px;">
+            Emergency Change Justification
+        </h1>
+       <!-- <p>Record: {!$CurrentPage.parameters.recId}</p>-->
+ 
+        <div style="font-weight: bold; margin-top: 12px;">1. What is the issue?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.issue}</div>
+ 
+        <div style="font-weight: bold; margin-top: 12px;">2. When did the issue start?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.startDate}</div>
+ 
+        <div style="font-weight: bold; margin-top: 12px;">3. What change do you need?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.changeNeeded}</div>
+ 
+        <div style="font-weight: bold; margin-top: 12px;">4. When do you plan to deploy this change to production?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.deployDate}</div>
+ 
+        <div style="font-weight: bold; margin-top: 12px;">5. Is an outage needed?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.outage}</div>
+ 
+        <div style="font-weight: bold; margin-top: 12px;">6. If yes, what and who will be affected, and have they been notified?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.affected}</div>
+ 
+        <div style="font-weight: bold; margin-top: 12px;">7. Why is this urgent?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.urgency}</div>
+ 
+        <div style="font-weight: bold; margin-top: 12px;">8. What happens if we wait?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.risk}</div>
+ 
+        <div style="font-weight: bold; margin-top: 12px;">9. How was the change tested? Who tested and approved?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.testing}</div>
+ 
+        <div style="font-weight: bold; margin-top: 12px;">10. How will this change be validated after deployment?</div>
+        <div style="margin-left: 10px; margin-bottom: 4px; white-space: pre-wrap;">{!$CurrentPage.parameters.validation}</div>
+ 
+    </div>
+</apex:page>

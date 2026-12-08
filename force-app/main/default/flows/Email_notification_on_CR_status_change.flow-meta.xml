@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Send_email_upon_CR_Status_change</name>
+        <label>Send email upon CR Status change</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <connector>
+            <targetReference>END_ELEMENT_2</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <elementReference>$Record.RequestedBy.Email</elementReference>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>OrgWideEmailAddress</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderAddress</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>noreply@apus.edu</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Change Request {!$Record.ChangeRequestNumber} Status has changed.</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>&lt;p&gt;{!emailtemplate}&lt;/p&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>useLineBreaks</name>
+        </inputParameters>
+        <inputParameters>
+            <name>recipientId</name>
+        </inputParameters>
+        <inputParameters>
+            <name>relatedRecordId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <apiVersion>67.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <ends>
+        <name>END_ELEMENT_2</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <environments>Default</environments>
+    <interviewLabel>Email notification on CR status change {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Email notification on CR status change</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>get_requested_user</name>
+        <label>get requested user</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Send_email_upon_CR_Status_change</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.RequestedById</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>User</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>get_requested_user</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Status</field>
+            <operator>IsChanged</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue>New</stringValue>
+            </value>
+        </filters>
+        <object>ChangeRequest</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>emailtemplate</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;!DOCTYPE html&gt;
+
+&lt;html lang=&quot;en&quot;&gt;
+
+&lt;head&gt;
+
+ &lt;meta charset=&quot;UTF-8&quot; /&gt;
+
+ &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot; /&gt;
+
+&lt;/head&gt;
+
+
+
+&lt;body style=&quot;margin:0; padding:0; background-color:#f0f2f5; font-family:Segoe UI,Tahoma,Verdana,sans-serif;&quot;&gt;
+
+&lt;p style=&quot;text-align: center;&quot;&gt;&lt;img src=&quot;https://apus-itsm--itsmfull.sandbox.my.salesforce.com/servlet/servlet.ImageServer?id=015WG00000B27FB&amp;oid=00DWG000006tpT3&amp;lastMod=1790657642000&quot;&gt;
+&lt;/p&gt;
+
+&lt;table width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot; style=&quot;background-color:#f0f2f5;&quot;&gt;
+
+ &lt;tr&gt;
+
+  &lt;td align=&quot;center&quot; style=&quot;padding:32px;&quot;&gt;
+
+
+
+   &lt;!-- Main Container --&gt;
+
+   &lt;table width=&quot;600&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;
+
+    style=&quot;background:#ffffff; border-radius:8px; border:1px solid #e0e0e0; font-family:Segoe UI,Tahoma,Verdana,sans-serif; font-size:13px; color:#333333;&quot;&gt;
+
+
+
+    &lt;!-- HEADER --&gt;
+
+    &lt;tr&gt;
+
+     &lt;td style=&quot;background:#efefef; padding:20px 30px;&quot;&gt;
+
+     &lt;/td&gt;
+
+    &lt;/tr&gt;
+
+
+
+    &lt;tr&gt;
+
+     &lt;td style=&quot;padding:30px;&quot;&gt;
+
+
+
+      &lt;!-- Message --&gt;
+
+      &lt;p style=&quot;margin:0 0 20px 0;&quot;&gt;
+
+       The Following Change Request Status has been Updated.
+
+      &lt;/p&gt;
+
+
+
+      &lt;!-- Details Table --&gt;
+
+      &lt;table width=&quot;100%&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; border=&quot;0&quot; style=&quot;border-collapse:collapse;&quot;&gt;
+
+
+
+       &lt;tr&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc; font-weight:bold; width:40%;&quot;&gt;
+
+         Change Request Number
+
+        &lt;/td&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc;&quot;&gt;
+
+        {!$Record.ChangeRequestNumber}
+
+        &lt;/td&gt;
+
+       &lt;/tr&gt;
+
+
+
+       &lt;tr&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc; font-weight:bold;&quot;&gt;
+
+         Status
+
+        &lt;/td&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc;&quot;&gt;
+
+        {!$Record.Status}
+
+        &lt;/td&gt;
+
+       &lt;/tr&gt;
+
+
+
+       &lt;tr&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc; font-weight:bold;&quot;&gt;
+
+         Requested by
+
+        &lt;/td&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc;&quot;&gt;
+
+{!get_requested_user.Name}
+
+        &lt;/td&gt;
+
+       &lt;/tr&gt;
+
+
+
+       &lt;tr&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc; font-weight:bold;&quot;&gt;
+
+         Subject
+
+        &lt;/td&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc;&quot;&gt;
+
+         {!$Record.Subject}
+
+        &lt;/td&gt;
+
+       &lt;/tr&gt;
+
+
+
+       &lt;tr&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc; font-weight:bold;&quot;&gt;
+
+         Assignment Group
+
+        &lt;/td&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc;&quot;&gt;
+
+         {!$Record.AssignedGroup.Name}
+
+        &lt;/td&gt;
+
+       &lt;/tr&gt;
+
+
+
+     &lt;tr&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc; font-weight:bold;&quot;&gt;
+
+         View Change Request
+
+        &lt;/td&gt;
+
+        &lt;td style=&quot;border:1px solid #dcdcdc;&quot;&gt;
+
+         &lt;a href=&quot;{!$Label.SF_Domain_URL}/lightning/r/ChangeRequest/{!$Record.Id}/view&quot;
+
+           target=&quot;_blank&quot;
+
+           style=&quot;color:#1b5fcc; text-decoration:none; font-weight:bold;&quot;&gt;
+
+          View Change Request
+
+         &lt;/a&gt;
+
+        &lt;/td&gt;
+
+       &lt;/tr&gt;
+
+
+
+      &lt;/table&gt;
+
+
+
+      &lt;!-- Regards --&gt;
+
+      &lt;p style=&quot;margin:20px 0 0 0;&quot;&gt;
+
+      Thanks &amp; Regards,&lt;br /&gt;
+
+       &lt;strong&gt;Change Management Team&lt;/strong&gt;
+
+      &lt;/p&gt;
+
+
+
+     &lt;/td&gt;
+
+    &lt;/tr&gt;
+
+
+
+    &lt;!-- FOOTER --&gt;
+
+    &lt;tr&gt;
+
+     &lt;td style=&quot;background:#efefef; text-align:center; padding:20px;&quot;&gt;
+
+      &lt;img src=&quot;&quot; width=&quot;120&quot; /&gt;
+
+     &lt;/td&gt;
+
+    &lt;/tr&gt;
+
+
+
+   &lt;/table&gt;
+
+
+
+  &lt;/td&gt;
+
+ &lt;/tr&gt;
+
+&lt;/table&gt;
+
+&lt;p style=&quot;text-align: center;&quot;&gt;&lt;img src=&quot;https://apus-itsm--itsmfull.sandbox.my.salesforce.com/servlet/servlet.ImageServer?id=015WG00000B27IP&amp;oid=00DWG000006tpT3&amp;lastMod=1790657611000&quot;&gt;
+&lt;/p&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;</text>
+    </textTemplates>
+</Flow>

@@ -1,0 +1,2363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>ActionDetail</name>
+        <label>Action Detail</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>Rasmussen CVUE Form-01tWj00000HMQA9IAP</actionName>
+        <actionType>createSvcRequest</actionType>
+        <connector>
+            <targetReference>Confirmation_Screen</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>ReportedById</name>
+            <value>
+                <elementReference>$User.Id</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Requested_For__c</name>
+            <value>
+                <elementReference>Requested_For_c.selectedChoiceValues</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Email_ID</name>
+            <value>
+                <elementReference>EmailId.displayValue</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Type</name>
+            <value>
+                <elementReference>Type</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Your_Email_Address_Type</name>
+            <value>
+                <elementReference>Your_Email_Address_Type</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Smallest_Student_Name</name>
+            <value>
+                <elementReference>Smallest_Student_Name</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Smallest_Student_Number</name>
+            <value>
+                <elementReference>Smallest_Student_Number</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Smallest_Sy_Student_Number</name>
+            <value>
+                <elementReference>Smallest_Sy_Student_Number</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Smallest_Current_Status</name>
+            <value>
+                <elementReference>Smallest_Current_Status</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Smallest_Expected_Start_Date</name>
+            <value>
+                <elementReference>DateFormula_Smallest_Expected_Start_Date</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Largest_Student_Name</name>
+            <value>
+                <elementReference>Largest_Student_Name</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Largest_Student_Number</name>
+            <value>
+                <elementReference>Largest_Student_Number</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Largest_SyStudent_Number</name>
+            <value>
+                <elementReference>Largest_SyStudent_Number</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Largest_Current_Status</name>
+            <value>
+                <elementReference>Largest_Current_Status</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Largest_Expected_Start_Date</name>
+            <value>
+                <elementReference>DateFormula_Largest_Expected_Start_Date</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Student_Number_of_the_record</name>
+            <value>
+                <elementReference>Student_Number_of_the_record</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Student_name_to_be_listen</name>
+            <value>
+                <elementReference>Student_name_to_be_listen</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Former_Student_Information__c</name>
+            <value>
+                <elementReference>Former_Student_Information_c</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Comments__c</name>
+            <value>
+                <elementReference>Comments_c</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Student_Number</name>
+            <value>
+                <elementReference>Student_Number</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Student_Name</name>
+            <value>
+                <elementReference>Student_Name</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Campus</name>
+            <value>
+                <elementReference>Campus</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Start_Date</name>
+            <value>
+                <elementReference>DateFormula_Start_Date</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Catalog_Code</name>
+            <value>
+                <elementReference>Catalog_Code</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Program_Enrollment_Status</name>
+            <value>
+                <elementReference>Program_Enrollment_Status_c</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Program_Version_Code</name>
+            <value>
+                <elementReference>Program_Version_Code_c</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Subject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Rasmussen CVUE Form</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>User_Email_Address</name>
+            <value>
+                <elementReference>User_Email_Address</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Sy_Student_ID</name>
+            <value>
+                <elementReference>Sy_Student_ID</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Date_recevied</name>
+            <value>
+                <elementReference>DateFormula_Date_recevied</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Document_Version</name>
+            <value>
+                <elementReference>Document_Version</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Institution</name>
+            <value>
+                <elementReference>Institution</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Award_Year</name>
+            <value>
+                <elementReference>Award_Year</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Change_Previous_Education_Field_To</name>
+            <value>
+                <elementReference>Change_Previous_Education_Field_To_picklist</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>Rasmussen CVUE Form-01tWj00000HMQA9IAP</nameSegment>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <choices>
+        <name>Active</name>
+        <choiceText>Active</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Active</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Applicant_Cancelled</name>
+        <choiceText>Applicant Cancelled</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Applicant Cancelled</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Applicant_Denied</name>
+        <choiceText>Applicant Denied</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Applicant Denied</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Application_Not_Completed</name>
+        <choiceText>Application Not Completed</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Application Not Completed</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Application_Sent</name>
+        <choiceText>Application Sent</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Application Sent</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Appointment_Completed</name>
+        <choiceText>Appointment Completed</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Appointment Completed</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Appointment_Set</name>
+        <choiceText>Appointment Set</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Appointment Set</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Associate_Degree</name>
+        <choiceText>Associate Degree</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Associate Degree</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Associate_Degree_GED</name>
+        <choiceText>Associate Degree - GED</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Associate Degree - GED</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Associate_Degree_Home_Schooled</name>
+        <choiceText>Associate Degree - Home Schooled</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Associate Degree - Home Schooled</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Attempted_Contact</name>
+        <choiceText>Attempted Contact</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Attempted Contact</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Bachelor_Degree</name>
+        <choiceText>Bachelor Degree</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Bachelor Degree</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Bachelor_Degree_GED</name>
+        <choiceText>Bachelor Degree - GED</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Bachelor Degree - GED</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Bachelor_Degree_Home_Schooled</name>
+        <choiceText>Bachelor Degree - Home Schooled</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Bachelor Degree - Home Schooled</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Being_Processed</name>
+        <choiceText>Being Processed</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Being Processed</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Campus_Changed</name>
+        <choiceText>Campus Changed</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Campus Changed</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Campus_Transfer_Received</name>
+        <choiceText>Campus Transfer Received</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Campus Transfer Received</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Campus_Transfer_Sent</name>
+        <choiceText>Campus Transfer Sent</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Campus Transfer Sent</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Cancel</name>
+        <choiceText>Cancel</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Cancel</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Cancel_Transfer</name>
+        <choiceText>Cancel Transfer</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Cancel Transfer</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Certificate</name>
+        <choiceText>Certificate</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Certificate</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Certificate_GED</name>
+        <choiceText>Certificate - GED</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Certificate - GED</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Certificate_Home_Schooled</name>
+        <choiceText>Certificate - Home Schooled</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Certificate - Home Schooled</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2020_2021_GRAD_Catalog_Code</name>
+        <choiceText>2020 - 2021 GRAD</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2020 - 2021 GRAD</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2020_August_Catalog_Code</name>
+        <choiceText>2020 August</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2020 August</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2021_2022_GRAD_Catalog_Code</name>
+        <choiceText>2021 - 2022 GRAD</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2021 - 2022 GRAD</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2021_August_Catalog_Code</name>
+        <choiceText>2021 August</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2021 August</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2021_November_Catalog_Code</name>
+        <choiceText>2021 November</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2021 November</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2022_2023_GRAD_Catalog_Code</name>
+        <choiceText>2022 - 2023 GRAD</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2022 - 2023 GRAD</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2022_April_Catalog_Code</name>
+        <choiceText>2022 April</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2022 April</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2022_August_Catalog_Code</name>
+        <choiceText>2022 August</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2022 August</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2022_January_Catalog_Code</name>
+        <choiceText>2022 January</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2022 January</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2023_April_Catalog_Code</name>
+        <choiceText>2023 April</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2023 April</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2023_August_Catalog_Code</name>
+        <choiceText>2023 August</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2023 August</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2023_January_Catalog_Code</name>
+        <choiceText>2023 January</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2023 January</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2023_July_Catalog_Code</name>
+        <choiceText>2023 July</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2023 July</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2024_August_Catalog_Code</name>
+        <choiceText>2024 August</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2024 August</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2024_January_Catalog_Code</name>
+        <choiceText>2024 January</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2024 January</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2024_July_Catalog_Code</name>
+        <choiceText>2024 July</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2024 July</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2024_July_GRAD_Catalog_Code</name>
+        <choiceText>2024 July GRAD</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2024 July GRAD</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2024_May_Catalog_Code</name>
+        <choiceText>2024 May</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2024 May</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2025_January_Catalog_Code</name>
+        <choiceText>2025 January</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2025 January</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_2026_February_Catalog_Code</name>
+        <choiceText>2026 February</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>2026 February</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Blank_Schedule_Folder_Support_Type</name>
+        <choiceText>Blank Schedule Folder Support</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Blank Schedule Folder Support</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Etrieve_Document_Removal_Type</name>
+        <choiceText>Etrieve Document Removal</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Etrieve Document Removal</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Merge_Duplicates_Type</name>
+        <choiceText>Merge Duplicates</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Merge Duplicates</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_None_Catalog_Code</name>
+        <choiceText>-- None --</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>-- None --</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_None_Document_Version</name>
+        <choiceText>-- None --</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>-- None --</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Original_Document_Version</name>
+        <choiceText>Original</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Original</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Previous_Education_Discrepancy_Update_Type</name>
+        <choiceText>Previous Education Discrepancy Update</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Previous Education Discrepancy Update</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Revision_Document_Version</name>
+        <choiceText>Revision</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Revision</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Complete</name>
+        <choiceText>Complete</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Complete</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Conversion_Error</name>
+        <choiceText>Conversion Error</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Conversion Error</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Denied</name>
+        <choiceText>Denied</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Denied</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Diploma</name>
+        <choiceText>Diploma</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Diploma</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Diploma_GED</name>
+        <choiceText>Diploma - GED</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Diploma - GED</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Diploma_Home_Schooled</name>
+        <choiceText>Diploma - Home Schooled</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Diploma - Home Schooled</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Dismissed</name>
+        <choiceText>Dismissed</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Dismissed</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Do_Not_Contact</name>
+        <choiceText>Do Not Contact</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Do Not Contact</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Dormant</name>
+        <choiceText>Dormant</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Dormant</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Forced_Exit</name>
+        <choiceText>Forced Exit</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Forced Exit</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>General_Equivalency_Diploma_GED</name>
+        <choiceText>General Equivalency Diploma (GED)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>General Equivalency Diploma (GED)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Graduate</name>
+        <choiceText>Graduate</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Graduate</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>High_School_Diploma</name>
+        <choiceText>High School Diploma</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>High School Diploma</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Historical_Record</name>
+        <choiceText>Historical Record</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Historical Record</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Home_Schooled</name>
+        <choiceText>Home Schooled</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Home Schooled</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Inactive</name>
+        <choiceText>Inactive</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Inactive</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Initiated_Communication</name>
+        <choiceText>Initiated Communication</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Initiated Communication</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Invalid_Inquiry_Bad_Data</name>
+        <choiceText>Invalid Inquiry Bad Data</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Invalid Inquiry Bad Data</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Invalid_Inquiry_Info_Not_Requested</name>
+        <choiceText>Invalid Inquiry Info Not Requested</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Invalid Inquiry Info Not Requested</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Manual_Application_Sent</name>
+        <choiceText>Manual Application Sent</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Manual Application Sent</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Master_s_and_Above</name>
+        <choiceText>Master&apos;s and Above</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Master&apos;s and Above</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Master_s_and_Above_GED</name>
+        <choiceText>Master&apos;s and Above - GED</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Master&apos;s and Above - GED</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Master_s_and_Above_Home_Schooled</name>
+        <choiceText>Master&apos;s and Above - Home Schooled</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Master&apos;s and Above - Home Schooled</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Medical_Leave</name>
+        <choiceText>Medical Leave</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Medical Leave</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Medical_Leave_2_Quarters</name>
+        <choiceText>Medical Leave 2 Quarters</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Medical Leave 2 Quarters</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Medical_Leave_Extended</name>
+        <choiceText>Medical Leave Extended</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Medical Leave Extended</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Medical_Leave_Return</name>
+        <choiceText>Medical Leave Return</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Medical Leave Return</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Medical_Leave_Withdrawal</name>
+        <choiceText>Medical Leave Withdrawal</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Medical Leave Withdrawal</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Military_Leave</name>
+        <choiceText>Military Leave</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Military Leave</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_Active</name>
+        <choiceText>NDS - Active</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - Active</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_Cancel</name>
+        <choiceText>NDS - Cancel</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - Cancel</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_Complete</name>
+        <choiceText>NDS - Complete</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - Complete</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_Dismissed</name>
+        <choiceText>NDS - Dismissed</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - Dismissed</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_No_Show</name>
+        <choiceText>NDS - No Show</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - No Show</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_Pending_Re_Entry</name>
+        <choiceText>NDS - Pending Re-Entry</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - Pending Re-Entry</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_Pending_Start</name>
+        <choiceText>NDS - Pending Start</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - Pending Start</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_Re_Entry</name>
+        <choiceText>NDS - Re-Entry</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - Re-Entry</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_Start</name>
+        <choiceText>NDS - Start</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - Start</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>NDS_Withdrawal</name>
+        <choiceText>NDS - Withdrawal</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>NDS - Withdrawal</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>New_Lead</name>
+        <choiceText>New Lead</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>New Lead</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>No_Show</name>
+        <choiceText>No Show</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>No Show</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>None</name>
+        <choiceText>-- None --</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>-- None --</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Other_New_Lead</name>
+        <choiceText>Other New Lead</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Other New Lead</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Pending_Credential_Awarded</name>
+        <choiceText>Pending Credential Awarded</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Pending Credential Awarded</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Pending_Graduate</name>
+        <choiceText>Pending Graduate</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Pending Graduate</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Pending_Start</name>
+        <choiceText>Pending Start</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Pending Start</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Program_Change</name>
+        <choiceText>Program Change</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Program Change</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Re_Apply</name>
+        <choiceText>Re-Apply</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Re-Apply</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Re_Entry</name>
+        <choiceText>Re-Entry</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Re-Entry</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Short_Term_Leave</name>
+        <choiceText>Short Term Leave</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Short Term Leave</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Short_Term_Leave_Return</name>
+        <choiceText>Short Term Leave Return</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Short Term Leave Return</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Short_Term_Leave_Withdrawal</name>
+        <choiceText>Short Term Leave Withdrawal</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Short Term Leave Withdrawal</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Some_College_No_Degree_Earned_GED</name>
+        <choiceText>Some College, No Degree Earned - GED</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Some College, No Degree Earned - GED</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Some_College_No_Degree_Earned_Home_Schooled</name>
+        <choiceText>Some College, No Degree Earned - Home Schooled</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Some College, No Degree Earned - Home Schooled</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Start</name>
+        <choiceText>Start</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Start</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Stop_Out</name>
+        <choiceText>Stop Out</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Stop Out</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Withdrawal</name>
+        <choiceText>Withdrawal</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Withdrawal</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Withdrawal_Credential_Awarded</name>
+        <choiceText>Withdrawal - Credential Awarded</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Withdrawal - Credential Awarded</stringValue>
+        </value>
+    </choices>
+    <description>Rasmussen CVUE Form</description>
+    <dynamicChoiceSets>
+        <description>Dynamic choice set for User lookup - Requested_For_c</description>
+        <name>get_user_records_requested_for_c</name>
+        <dataType>String</dataType>
+        <displayField>Name</displayField>
+        <object>User</object>
+        <valueField>Id</valueField>
+    </dynamicChoiceSets>
+    <dynamicChoiceSets>
+        <name>GetProgramVersionCode</name>
+        <collectionReference>Get_Program_Version_Code_Metadata</collectionReference>
+        <dataType>String</dataType>
+        <displayField>Label</displayField>
+        <object>Program_Version_Code__mdt</object>
+        <valueField>Label</valueField>
+    </dynamicChoiceSets>
+    <dynamicChoiceSets>
+        <name>UserCollection</name>
+        <collectionReference>Get_Users</collectionReference>
+        <dataType>String</dataType>
+        <displayField>Name</displayField>
+        <object>User</object>
+        <valueField>Id</valueField>
+    </dynamicChoiceSets>
+    <ends>
+        <name>END_ELEMENT_2</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <environments>Default</environments>
+    <formulas>
+        <name>DateFormula_Date_recevied</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!Date_recevied}), &quot;&quot;, TEXT(YEAR({!Date_recevied})) &amp; &quot;-&quot; &amp; LPAD(TEXT(MONTH({!Date_recevied})), 2, &quot;0&quot;) &amp; &quot;-&quot; &amp; LPAD(TEXT(DAY({!Date_recevied})), 2, &quot;0&quot;))</expression>
+    </formulas>
+    <formulas>
+        <name>DateFormula_Largest_Expected_Start_Date</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!Largest_Expected_Start_Date}), &quot;&quot;, TEXT(YEAR({!Largest_Expected_Start_Date})) &amp; &quot;-&quot; &amp; LPAD(TEXT(MONTH({!Largest_Expected_Start_Date})), 2, &quot;0&quot;) &amp; &quot;-&quot; &amp; LPAD(TEXT(DAY({!Largest_Expected_Start_Date})), 2, &quot;0&quot;))</expression>
+    </formulas>
+    <formulas>
+        <name>DateFormula_Smallest_Expected_Start_Date</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!Smallest_Expected_Start_Date}), &quot;&quot;, TEXT(YEAR({!Smallest_Expected_Start_Date})) &amp; &quot;-&quot; &amp; LPAD(TEXT(MONTH({!Smallest_Expected_Start_Date})), 2, &quot;0&quot;) &amp; &quot;-&quot; &amp; LPAD(TEXT(DAY({!Smallest_Expected_Start_Date})), 2, &quot;0&quot;))</expression>
+    </formulas>
+    <formulas>
+        <name>DateFormula_Start_Date</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!Start_Date}), &quot;&quot;, TEXT(YEAR({!Start_Date})) &amp; &quot;-&quot; &amp; LPAD(TEXT(MONTH({!Start_Date})), 2, &quot;0&quot;) &amp; &quot;-&quot; &amp; LPAD(TEXT(DAY({!Start_Date})), 2, &quot;0&quot;))</expression>
+    </formulas>
+    <formulas>
+        <name>Requestor</name>
+        <dataType>String</dataType>
+        <expression>TRIM(
+  {!$User.FirstName} &amp;
+  &quot; &quot; &amp;
+  IF(
+    ISBLANK({!$User.MiddleName}),
+    &quot;&quot;,
+    {!$User.MiddleName} &amp; &quot; &quot;
+  ) &amp;
+  {!$User.LastName}
+)</expression>
+    </formulas>
+    <interviewLabel>Rasmussen_CVUE_Form</interviewLabel>
+    <label>Rasmussen_CVUE_Form</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <recordLookups>
+        <name>Get_Program_Version_Code_Metadata</name>
+        <label>Get Program Version Code Metadata</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Rasmussen_CVUE_Form</targetReference>
+        </connector>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>Program_Version_Code__mdt</object>
+        <sortField>Label</sortField>
+        <sortOrder>Asc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Users</name>
+        <label>Get Users</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Program_Version_Code_Metadata</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>IsActive</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>User</object>
+        <sortField>Name</sortField>
+        <sortOrder>Asc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <screens>
+        <name>Confirmation_Screen</name>
+        <label>Confirmation</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>END_ELEMENT_2</targetReference>
+        </connector>
+        <fields>
+            <name>hd</name>
+            <fieldText>&lt;h2&gt;Rasmussen CVUE Form&lt;/h2&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>ConfirmationScreenResult</name>
+            <fieldText>ServiceRequest created successfully with ID : &lt;a href=&apos;/{!ActionDetail.svcRequestCreationResult.serviceRequestDetails.anchorEntityId}&apos; target=&apos;_blank&apos;&gt;{!ActionDetail.svcRequestCreationResult.serviceRequestDetails.anchorEntityNumber}&lt;/a&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <helpText>Confirmation</helpText>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <name>Rasmussen_CVUE_Form</name>
+        <label>Rasmussen CVUE Form</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>ActionDetail</targetReference>
+        </connector>
+        <fields>
+            <name>header</name>
+            <fieldText>&lt;h2&gt;Rasmussen CVUE Form&lt;/h2&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>ReportedById</name>
+            <dataType>String</dataType>
+            <defaultValue>
+                <elementReference>Requestor</elementReference>
+            </defaultValue>
+            <fieldText>Reported By</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isDisabled>
+                <booleanValue>true</booleanValue>
+            </isDisabled>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!ReportedById}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Requested_For_c</name>
+            <choiceReferences>UserCollection</choiceReferences>
+            <defaultValue>
+                <elementReference>$User.Id</elementReference>
+            </defaultValue>
+            <extensionName>flowruntime:choiceLookup</extensionName>
+            <fieldText>Requested For</fieldText>
+            <fieldType>ComponentChoice</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <storeOutputAutomatically>true</storeOutputAutomatically>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>EmailId</name>
+            <extensionName>c:dynamicDisplay</extensionName>
+            <fieldType>ComponentInstance</fieldType>
+            <inputParameters>
+                <name>objectName</name>
+                <value>
+                    <stringValue>User</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>fieldToReturn</name>
+                <value>
+                    <stringValue>Email</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>fieldToCompare</name>
+                <value>
+                    <stringValue>Id</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>compareValue</name>
+                <value>
+                    <elementReference>Requested_For_c.selectedChoiceValues</elementReference>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>displayLabel</name>
+                <value>
+                    <stringValue>Email Id</stringValue>
+                </value>
+            </inputParameters>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <storeOutputAutomatically>true</storeOutputAutomatically>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Type</name>
+            <choiceReferences>Choice_Blank_Schedule_Folder_Support_Type</choiceReferences>
+            <choiceReferences>Choice_Etrieve_Document_Removal_Type</choiceReferences>
+            <choiceReferences>Choice_Merge_Duplicates_Type</choiceReferences>
+            <choiceReferences>Choice_Previous_Education_Discrepancy_Update_Type</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Type</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Your_Email_Address_Type</name>
+            <dataType>String</dataType>
+            <fieldText>Your Email Address</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Your_Email_Address_Type}) &lt;= 250)</formulaExpression>
+            </validationRule>
+            <visibilityRule>
+                <conditionLogic>or</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Merge_Duplicates_Type</elementReference>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Blank_Schedule_Folder_Support_Type</elementReference>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Etrieve_Document_Removal_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Original_Record_Smallest_Student_Number</name>
+            <fieldText>Original Record: (Smallest Student Number)</fieldText>
+            <fieldType>RegionContainer</fieldType>
+            <fields>
+                <name>Original_Record_Smallest_Student_Number_Column1</name>
+                <fieldType>Region</fieldType>
+                <fields>
+                    <name>Smallest_Student_Name</name>
+                    <dataType>String</dataType>
+                    <fieldText>Smallest Student Name</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Smallest_Student_Name}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Smallest_Student_Number</name>
+                    <dataType>String</dataType>
+                    <fieldText>Smallest Student Number</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Smallest_Student_Number}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Smallest_Sy_Student_Number</name>
+                    <dataType>String</dataType>
+                    <fieldText>Smallest Sy Student Number</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Smallest_Sy_Student_Number}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Smallest_Current_Status</name>
+                    <dataType>String</dataType>
+                    <fieldText>Smallest Current Status</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Smallest_Current_Status}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Smallest_Expected_Start_Date</name>
+                    <dataType>Date</dataType>
+                    <fieldText>Smallest Expected Start Date</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                </fields>
+                <inputParameters>
+                    <name>width</name>
+                    <value>
+                        <stringValue>12</stringValue>
+                    </value>
+                </inputParameters>
+                <isRequired>false</isRequired>
+            </fields>
+            <isRequired>false</isRequired>
+            <regionContainerType>SectionWithHeader</regionContainerType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Merge_Duplicates_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>New_Record_Largest_Student_Number</name>
+            <fieldText>New Record : (Largest Student Number)</fieldText>
+            <fieldType>RegionContainer</fieldType>
+            <fields>
+                <name>New_Record_Largest_Student_Number_Column1</name>
+                <fieldType>Region</fieldType>
+                <fields>
+                    <name>Largest_Student_Name</name>
+                    <dataType>String</dataType>
+                    <fieldText>Largest Student Name</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Largest_Student_Name}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Largest_Student_Number</name>
+                    <dataType>String</dataType>
+                    <fieldText>Largest Student Number</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Largest_Student_Number}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Largest_SyStudent_Number</name>
+                    <dataType>String</dataType>
+                    <fieldText>Largest SyStudent Number</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Largest_SyStudent_Number}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Largest_Current_Status</name>
+                    <dataType>String</dataType>
+                    <fieldText>Largest Current Status</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Largest_Current_Status}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Largest_Expected_Start_Date</name>
+                    <dataType>Date</dataType>
+                    <fieldText>Largest Expected Start Date</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                </fields>
+                <fields>
+                    <name>Student_Number_of_the_record</name>
+                    <dataType>String</dataType>
+                    <fieldText>Student Number of the record you are currently working:</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Student_Number_of_the_record}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Former_Student_Information_c</name>
+                    <dataType>String</dataType>
+                    <fieldText>Former Student Information</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <helpText>&lt;p&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 16px; font-family: Lato, sans-serif; color: rgb(24, 26, 31);&quot;&gt;Fill details of former name, former email address, Student stated graduated/withdrew, etc.&lt;/span&gt;&lt;/p&gt;</helpText>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Former_Student_Information_c}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <fields>
+                    <name>Student_name_to_be_listen</name>
+                    <dataType>String</dataType>
+                    <fieldText>Student name to be listen on Student Master upon merge:</fieldText>
+                    <fieldType>InputField</fieldType>
+                    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+                    <isRequired>false</isRequired>
+                    <styleProperties>
+                        <verticalAlignment>
+                            <stringValue>top</stringValue>
+                        </verticalAlignment>
+                        <width>
+                            <stringValue>6</stringValue>
+                        </width>
+                    </styleProperties>
+                    <validationRule>
+                        <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                        <formulaExpression>(LEN({!Student_name_to_be_listen}) &lt;= 250)</formulaExpression>
+                    </validationRule>
+                </fields>
+                <inputParameters>
+                    <name>width</name>
+                    <value>
+                        <stringValue>12</stringValue>
+                    </value>
+                </inputParameters>
+                <isRequired>false</isRequired>
+            </fields>
+            <isRequired>false</isRequired>
+            <regionContainerType>SectionWithHeader</regionContainerType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Merge_Duplicates_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>User_Email_Address</name>
+            <dataType>String</dataType>
+            <fieldText>User Email Address:</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!User_Email_Address}) &lt;= 250)</formulaExpression>
+            </validationRule>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Previous_Education_Discrepancy_Update_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Student_Name</name>
+            <dataType>String</dataType>
+            <fieldText>Student Name</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Student_Name}) &lt;= 250)</formulaExpression>
+            </validationRule>
+            <visibilityRule>
+                <conditionLogic>or</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Blank_Schedule_Folder_Support_Type</elementReference>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Previous_Education_Discrepancy_Update_Type</elementReference>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Etrieve_Document_Removal_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Student_Number</name>
+            <dataType>String</dataType>
+            <fieldText>Student Number</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Student_Number}) &lt;= 250)</formulaExpression>
+            </validationRule>
+            <visibilityRule>
+                <conditionLogic>or</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Blank_Schedule_Folder_Support_Type</elementReference>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Previous_Education_Discrepancy_Update_Type</elementReference>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Etrieve_Document_Removal_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Campus</name>
+            <dataType>String</dataType>
+            <fieldText>Campus</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Campus}) &lt;= 250)</formulaExpression>
+            </validationRule>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Blank_Schedule_Folder_Support_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Program_Enrollment_Status_c</name>
+            <choiceReferences>Active</choiceReferences>
+            <choiceReferences>Applicant_Cancelled</choiceReferences>
+            <choiceReferences>Applicant_Denied</choiceReferences>
+            <choiceReferences>Application_Not_Completed</choiceReferences>
+            <choiceReferences>Application_Sent</choiceReferences>
+            <choiceReferences>Appointment_Completed</choiceReferences>
+            <choiceReferences>Appointment_Set</choiceReferences>
+            <choiceReferences>Attempted_Contact</choiceReferences>
+            <choiceReferences>Being_Processed</choiceReferences>
+            <choiceReferences>Campus_Changed</choiceReferences>
+            <choiceReferences>Campus_Transfer_Received</choiceReferences>
+            <choiceReferences>Campus_Transfer_Sent</choiceReferences>
+            <choiceReferences>Cancel</choiceReferences>
+            <choiceReferences>Cancel_Transfer</choiceReferences>
+            <choiceReferences>Complete</choiceReferences>
+            <choiceReferences>Conversion_Error</choiceReferences>
+            <choiceReferences>Denied</choiceReferences>
+            <choiceReferences>Dismissed</choiceReferences>
+            <choiceReferences>Do_Not_Contact</choiceReferences>
+            <choiceReferences>Dormant</choiceReferences>
+            <choiceReferences>Forced_Exit</choiceReferences>
+            <choiceReferences>Graduate</choiceReferences>
+            <choiceReferences>Historical_Record</choiceReferences>
+            <choiceReferences>Inactive</choiceReferences>
+            <choiceReferences>Initiated_Communication</choiceReferences>
+            <choiceReferences>Invalid_Inquiry_Bad_Data</choiceReferences>
+            <choiceReferences>Invalid_Inquiry_Info_Not_Requested</choiceReferences>
+            <choiceReferences>Manual_Application_Sent</choiceReferences>
+            <choiceReferences>Medical_Leave</choiceReferences>
+            <choiceReferences>Medical_Leave_2_Quarters</choiceReferences>
+            <choiceReferences>Medical_Leave_Extended</choiceReferences>
+            <choiceReferences>Medical_Leave_Return</choiceReferences>
+            <choiceReferences>Medical_Leave_Withdrawal</choiceReferences>
+            <choiceReferences>Military_Leave</choiceReferences>
+            <choiceReferences>NDS_Active</choiceReferences>
+            <choiceReferences>NDS_Cancel</choiceReferences>
+            <choiceReferences>NDS_Complete</choiceReferences>
+            <choiceReferences>NDS_Dismissed</choiceReferences>
+            <choiceReferences>NDS_No_Show</choiceReferences>
+            <choiceReferences>NDS_Pending_Re_Entry</choiceReferences>
+            <choiceReferences>NDS_Pending_Start</choiceReferences>
+            <choiceReferences>NDS_Re_Entry</choiceReferences>
+            <choiceReferences>NDS_Start</choiceReferences>
+            <choiceReferences>NDS_Withdrawal</choiceReferences>
+            <choiceReferences>New_Lead</choiceReferences>
+            <choiceReferences>No_Show</choiceReferences>
+            <choiceReferences>Other_New_Lead</choiceReferences>
+            <choiceReferences>Pending_Credential_Awarded</choiceReferences>
+            <choiceReferences>Pending_Graduate</choiceReferences>
+            <choiceReferences>Pending_Start</choiceReferences>
+            <choiceReferences>Program_Change</choiceReferences>
+            <choiceReferences>Re_Apply</choiceReferences>
+            <choiceReferences>Re_Entry</choiceReferences>
+            <choiceReferences>Short_Term_Leave</choiceReferences>
+            <choiceReferences>Short_Term_Leave_Return</choiceReferences>
+            <choiceReferences>Short_Term_Leave_Withdrawal</choiceReferences>
+            <choiceReferences>Start</choiceReferences>
+            <choiceReferences>Stop_Out</choiceReferences>
+            <choiceReferences>Withdrawal</choiceReferences>
+            <choiceReferences>Withdrawal_Credential_Awarded</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Program Enrollment Status</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Blank_Schedule_Folder_Support_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Start_Date</name>
+            <dataType>Date</dataType>
+            <fieldText>Start Date</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Blank_Schedule_Folder_Support_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Catalog_Code</name>
+            <choiceReferences>Choice_2020_August_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2020_2021_GRAD_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2021_August_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2021_November_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2021_2022_GRAD_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2022_April_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2022_August_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2022_January_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2022_2023_GRAD_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2023_April_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2023_August_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2023_January_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2023_July_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2024_August_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2024_January_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2024_July_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2024_July_GRAD_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2024_May_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2025_January_Catalog_Code</choiceReferences>
+            <choiceReferences>Choice_2026_February_Catalog_Code</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Catalog Code</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Blank_Schedule_Folder_Support_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Program_Version_Code_c</name>
+            <choiceReferences>GetProgramVersionCode</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Program Version Code</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Blank_Schedule_Folder_Support_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Change_Previous_Education_Field_To_picklist</name>
+            <choiceReferences>Associate_Degree</choiceReferences>
+            <choiceReferences>Associate_Degree_GED</choiceReferences>
+            <choiceReferences>Associate_Degree_Home_Schooled</choiceReferences>
+            <choiceReferences>Bachelor_Degree</choiceReferences>
+            <choiceReferences>Bachelor_Degree_GED</choiceReferences>
+            <choiceReferences>Bachelor_Degree_Home_Schooled</choiceReferences>
+            <choiceReferences>Certificate</choiceReferences>
+            <choiceReferences>Certificate_GED</choiceReferences>
+            <choiceReferences>Certificate_Home_Schooled</choiceReferences>
+            <choiceReferences>Diploma</choiceReferences>
+            <choiceReferences>Diploma_GED</choiceReferences>
+            <choiceReferences>Diploma_Home_Schooled</choiceReferences>
+            <choiceReferences>General_Equivalency_Diploma_GED</choiceReferences>
+            <choiceReferences>High_School_Diploma</choiceReferences>
+            <choiceReferences>Home_Schooled</choiceReferences>
+            <choiceReferences>Master_s_and_Above</choiceReferences>
+            <choiceReferences>Master_s_and_Above_GED</choiceReferences>
+            <choiceReferences>Master_s_and_Above_Home_Schooled</choiceReferences>
+            <choiceReferences>Some_College_No_Degree_Earned_GED</choiceReferences>
+            <choiceReferences>Some_College_No_Degree_Earned_Home_Schooled</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Change Previous Education Field To</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Previous_Education_Discrepancy_Update_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Sy_Student_ID</name>
+            <dataType>String</dataType>
+            <fieldText>Sy Student ID:</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Sy_Student_ID}) &lt;= 250)</formulaExpression>
+            </validationRule>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Etrieve_Document_Removal_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Date_recevied</name>
+            <dataType>Date</dataType>
+            <fieldText>Date recevied</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Etrieve_Document_Removal_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Document_Version</name>
+            <choiceReferences>Choice_Original_Document_Version</choiceReferences>
+            <choiceReferences>Choice_Revision_Document_Version</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Document Version</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Etrieve_Document_Removal_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Institution</name>
+            <dataType>String</dataType>
+            <fieldText>Institution</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Institution}) &lt;= 250)</formulaExpression>
+            </validationRule>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Etrieve_Document_Removal_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Award_Year</name>
+            <dataType>String</dataType>
+            <fieldText>Award Year</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>6</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Award_Year}) &lt;= 250)</formulaExpression>
+            </validationRule>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Etrieve_Document_Removal_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>Comments_c</name>
+            <dataType>String</dataType>
+            <fieldText>Comments</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Comments_c}) &lt;= 250)</formulaExpression>
+            </validationRule>
+            <visibilityRule>
+                <conditionLogic>or</conditionLogic>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Merge_Duplicates_Type</elementReference>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Blank_Schedule_Folder_Support_Type</elementReference>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>Type</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Choice_Etrieve_Document_Removal_Type</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <helpText>Rasmussen CVUE Form</helpText>
+        <nextOrFinishButtonLabel>Submit</nextOrFinishButtonLabel>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Users</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>BlankCheck</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <booleanValue>false</booleanValue>
+        </value>
+    </variables>
+</Flow>

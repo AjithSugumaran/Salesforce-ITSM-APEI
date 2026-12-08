@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <actionCalls>
+        <name>ActionDetail</name>
+        <label>Action Detail</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>Facilities Service Catalog-01tWj00000HMOt7IAH</actionName>
+        <actionType>createSvcRequest</actionType>
+        <connector>
+            <targetReference>Confirmation_Screen</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>Campus</name>
+            <value>
+                <elementReference>Campus</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Subject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Facilities Service Catalog</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Requested_For__c</name>
+            <value>
+                <elementReference>Requested_For_c.selectedChoiceValues</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Email_Id</name>
+            <value>
+                <elementReference>EmailId.displayValue</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Additional_Details__c</name>
+            <value>
+                <elementReference>Additional_Details_c</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Campus__c</name>
+            <value>
+                <elementReference>Campus</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Add_Attachment</name>
+            <value>
+                <elementReference>Add_Attachment.contentDocIds</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Category__c</name>
+            <value>
+                <elementReference>category_value</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Sub_Category__c</name>
+            <value>
+                <elementReference>sub_category_value</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Priority</name>
+            <value>
+                <elementReference>Priority</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>ReportedById</name>
+            <value>
+                <elementReference>$User.Id</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>Facilities_Request_Type__c</name>
+            <value>
+                <elementReference>Facilities_Request_Type_c</elementReference>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>Facilities Service Catalog-01tWj00000HMOt7IAH</nameSegment>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <choices>
+        <name>APUAMUCharlesTown</name>
+        <choiceText>APU/AMU - Charles Town</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>APU/AMU - Charles Town</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Emergency_Request_Type</name>
+        <choiceText>Emergency</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Emergency</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Hondros_Akron_Campus</name>
+        <choiceText>Hondros - Akron</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Hondros - Akron</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Hondros_Cincinnati_Campus</name>
+        <choiceText>Hondros - Cincinnati</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Hondros - Cincinnati</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Hondros_Cleveland_Campus</name>
+        <choiceText>Hondros - Cleveland</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Hondros - Cleveland</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Hondros_Columbus_Campus</name>
+        <choiceText>Hondros - Columbus</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Hondros - Columbus</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Hondros_Dayton_Campus</name>
+        <choiceText>Hondros - Dayton</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Hondros - Dayton</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Hondros_Detroit_Campus</name>
+        <choiceText>Hondros - Detroit</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Hondros - Detroit</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Hondros_Indianapolis_Campus</name>
+        <choiceText>Hondros - Indianapolis</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Hondros - Indianapolis</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Hondros_Toledo_Campus</name>
+        <choiceText>Hondros - Toledo</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Hondros - Toledo</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Non_Emergency_Request_Type</name>
+        <choiceText>Non-Emergency</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Non-Emergency</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_P1_Critical_Priority</name>
+        <choiceText>1 - Critical</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Critical</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_P2_High_Priority</name>
+        <choiceText>2 - High</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>High</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_P3_Medium_Priority</name>
+        <choiceText>3 - Medium</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Medium</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_P4_Low_Priority</name>
+        <choiceText>4 - Low</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Low</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Aurora_AUR_Campus</name>
+        <choiceText>Rasmussen - Aurora (AUR)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Aurora (AUR)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Bloomington_BMT_Campus</name>
+        <choiceText>Rasmussen - Bloomington (BMT)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Bloomington (BMT)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Brandon_BRD_Campus</name>
+        <choiceText>Rasmussen - Brandon (BRD)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Brandon (BRD)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Central_Pasco_CPO_Campus</name>
+        <choiceText>Rasmussen - Central Pasco (CPO)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Central Pasco (CPO)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Eagan_EGN_Campus</name>
+        <choiceText>Rasmussen - Eagan (EGN)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Eagan (EGN)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Fargo_FGO_Campus</name>
+        <choiceText>Rasmussen - Fargo (FGO)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Fargo (FGO)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Fort_Myers_FTM_Campus</name>
+        <choiceText>Rasmussen - Fort Myers (FTM)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Fort Myers (FTM)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Hennepin_Anoka_HNA_Campus</name>
+        <choiceText>Rasmussen - Hennepin Anoka (HNA)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Hennepin Anoka (HNA)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Hennepin_Anoka_OOP_Campus</name>
+        <choiceText>Rasmussen - Hennepin Anoka (OOP)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Hennepin Anoka (OOP)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Mankato_MKO_Campus</name>
+        <choiceText>Rasmussen - Mankato (MKO)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Mankato (MKO)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Mokena_MTP_Campus</name>
+        <choiceText>Rasmussen - Mokena (MTP)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Mokena (MTP)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Moorhead_MHD_Campus</name>
+        <choiceText>Rasmussen - Moorhead (MHD)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Moorhead (MHD)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_North_Orlando_N_ORL_Campus</name>
+        <choiceText>Rasmussen - North Orlando (N-ORL)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - North Orlando (N-ORL)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Ocala_OCL_Campus</name>
+        <choiceText>Rasmussen - Ocala (OCL)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Ocala (OCL)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Orlando_II_ORL_II_Campus</name>
+        <choiceText>Rasmussen - Orlando II (ORL II)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Orlando II (ORL II)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Overland_Park_OVP_Campus</name>
+        <choiceText>Rasmussen - Overland Park (OVP)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Overland Park (OVP)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Rockford_RKF_Campus</name>
+        <choiceText>Rasmussen - Rockford (RKF)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Rockford (RKF)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Romeoville_RMV_Campus</name>
+        <choiceText>Rasmussen - Romeoville (RMV)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Romeoville (RMV)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_St_Cloud_STC_Campus</name>
+        <choiceText>Rasmussen - St. Cloud (STC)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - St. Cloud (STC)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Choice_Rasmussen_Topeka_TPK_Campus</name>
+        <choiceText>Rasmussen - Topeka (TPK)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Topeka (TPK)</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Emergency</name>
+        <choiceText>Emergency</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Emergency</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>Non_Emergency</name>
+        <choiceText>Non-Emergency</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Non-Emergency</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>RasmussenDeerfieldBeach</name>
+        <choiceText>Rasmussen - Deerfield Beach (DFB)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Deerfield Beach</stringValue>
+        </value>
+    </choices>
+    <choices>
+        <name>RasmussenTampaBrandonBRD</name>
+        <choiceText>Rasmussen - Tampa/Brandon (BRD)</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Rasmussen - Tampa/Brandon (BRD)</stringValue>
+        </value>
+    </choices>
+    <description>Please use this catalog to place a facilities service request</description>
+    <dynamicChoiceSets>
+        <name>ChoiceSet_Category_c</name>
+        <dataType>Picklist</dataType>
+        <displayField xsi:nil="true"/>
+        <object xsi:nil="true"/>
+        <picklistField>Category__c</picklistField>
+        <picklistObject>ServiceRequest</picklistObject>
+    </dynamicChoiceSets>
+    <dynamicChoiceSets>
+        <name>ChoiceSet_Sub_Category_c</name>
+        <dataType>Picklist</dataType>
+        <displayField xsi:nil="true"/>
+        <object xsi:nil="true"/>
+        <picklistField>Sub_Category__c</picklistField>
+        <picklistObject>ServiceRequest</picklistObject>
+    </dynamicChoiceSets>
+    <dynamicChoiceSets>
+        <name>chooseCampus</name>
+        <dataType>Picklist</dataType>
+        <displayField xsi:nil="true"/>
+        <object xsi:nil="true"/>
+        <picklistField>Campus__c</picklistField>
+        <picklistObject>ServiceRequest</picklistObject>
+    </dynamicChoiceSets>
+    <dynamicChoiceSets>
+        <description>Dynamic choice set for User lookup - Requested_For_c</description>
+        <name>get_user_records_requested_for_c</name>
+        <dataType>String</dataType>
+        <displayField>Name</displayField>
+        <object>User</object>
+        <valueField>Id</valueField>
+    </dynamicChoiceSets>
+    <dynamicChoiceSets>
+        <name>GetUserCollection</name>
+        <collectionReference>Get_Users</collectionReference>
+        <dataType>String</dataType>
+        <displayField>Name</displayField>
+        <object>User</object>
+        <valueField>Id</valueField>
+    </dynamicChoiceSets>
+    <ends>
+        <name>END_ELEMENT_2</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <environments>Default</environments>
+    <formulas>
+        <name>Requestor</name>
+        <dataType>String</dataType>
+        <expression>TRIM(
+  {!$User.FirstName} &amp;
+  &quot; &quot; &amp;
+  IF(
+    ISBLANK({!$User.MiddleName}),
+    &quot;&quot;,
+    {!$User.MiddleName} &amp; &quot; &quot;
+  ) &amp;
+  {!$User.LastName}
+)</expression>
+    </formulas>
+    <interviewLabel>Facilities_Service_Catalog</interviewLabel>
+    <label>Facilities_Service_Catalog</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <recordLookups>
+        <name>Get_Users</name>
+        <label>Get Users</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Facilities_Service_Catalog</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>IsActive</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>User</object>
+        <sortField>Name</sortField>
+        <sortOrder>Asc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <runInMode>SystemModeWithoutSharing</runInMode>
+    <screens>
+        <name>Confirmation_Screen</name>
+        <label>Confirmation</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>END_ELEMENT_2</targetReference>
+        </connector>
+        <fields>
+            <name>hdd</name>
+            <fieldText>&lt;h2&gt;&lt;strong&gt;Facilities Service Catalog&lt;/strong&gt;&lt;/h2&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>ConfirmationScreenResult</name>
+            <fieldText>ServiceRequest created successfully with ID : &lt;a href=&apos;/{!ActionDetail.svcRequestCreationResult.serviceRequestDetails.anchorEntityId}&apos; target=&apos;_blank&apos;&gt;{!ActionDetail.svcRequestCreationResult.serviceRequestDetails.anchorEntityNumber}&lt;/a&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <helpText>Confirmation</helpText>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <name>Facilities_Service_Catalog</name>
+        <label>Facilities Service Catalog</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>ActionDetail</targetReference>
+        </connector>
+        <fields>
+            <name>hd</name>
+            <fieldText>&lt;h2&gt;Facilities Service Catalog&lt;/h2&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>overview</name>
+            <fieldText>&lt;p&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 16px; font-family: Lato, sans-serif; color: rgb(101, 110, 129);&quot;&gt;Please use this catalog to place a facilities service request&lt;/span&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>ReportedById</name>
+            <dataType>String</dataType>
+            <defaultValue>
+                <elementReference>Requestor</elementReference>
+            </defaultValue>
+            <fieldText>Reported By</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isDisabled>
+                <booleanValue>true</booleanValue>
+            </isDisabled>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!ReportedById}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Requested_For_c</name>
+            <choiceReferences>GetUserCollection</choiceReferences>
+            <defaultValue>
+                <elementReference>$User.Id</elementReference>
+            </defaultValue>
+            <extensionName>flowruntime:choiceLookup</extensionName>
+            <fieldText>Requested For</fieldText>
+            <fieldType>ComponentChoice</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <storeOutputAutomatically>true</storeOutputAutomatically>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>EmailId</name>
+            <extensionName>c:dynamicDisplay</extensionName>
+            <fieldType>ComponentInstance</fieldType>
+            <inputParameters>
+                <name>objectName</name>
+                <value>
+                    <stringValue>User</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>fieldToReturn</name>
+                <value>
+                    <stringValue>Email</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>fieldToCompare</name>
+                <value>
+                    <stringValue>Id</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>compareValue</name>
+                <value>
+                    <elementReference>Requested_For_c.selectedChoiceValues</elementReference>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>displayLabel</name>
+                <value>
+                    <stringValue>Email Id</stringValue>
+                </value>
+            </inputParameters>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <storeOutputAutomatically>true</storeOutputAutomatically>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Facilities_Request_Type_c</name>
+            <choiceReferences>Emergency</choiceReferences>
+            <choiceReferences>Non_Emergency</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Request Type</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Emergency_pop_up</name>
+            <fieldText>&lt;p&gt;For emergency tickets, please follow-up with an immediate phone call to Cheryl Roberts (813-720-5390) or Allison Knight (240-446-7993) after submitting service request.&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Facilities_Request_Type_c</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <elementReference>Emergency</elementReference>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <fields>
+            <name>DP_Category</name>
+            <extensionName>flowruntime:dependentPicklists</extensionName>
+            <fieldType>ComponentInstance</fieldType>
+            <inputParameters>
+                <name>dependencyWrapperApiName</name>
+                <value>
+                    <stringValue>ServiceRequest</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>topPicklistApiName</name>
+                <value>
+                    <stringValue>Category__c</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>middlePicklistApiName</name>
+                <value>
+                    <stringValue>Sub_Category__c</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>topLabel</name>
+                <value>
+                    <stringValue>Category</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>middleLabel</name>
+                <value>
+                    <stringValue>Sub Category</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>topRequired</name>
+                <value>
+                    <booleanValue>true</booleanValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>middleRequired</name>
+                <value>
+                    <booleanValue>true</booleanValue>
+                </value>
+            </inputParameters>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <outputParameters>
+                <assignToReference>category_value</assignToReference>
+                <name>topValue</name>
+            </outputParameters>
+            <outputParameters>
+                <assignToReference>sub_category_value</assignToReference>
+                <name>middleValue</name>
+            </outputParameters>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Priority</name>
+            <choiceReferences>Choice_P1_Critical_Priority</choiceReferences>
+            <choiceReferences>Choice_P2_High_Priority</choiceReferences>
+            <choiceReferences>Choice_P3_Medium_Priority</choiceReferences>
+            <choiceReferences>Choice_P4_Low_Priority</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Priority</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Campus</name>
+            <choiceReferences>chooseCampus</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Campus</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Additional_Details_c</name>
+            <dataType>String</dataType>
+            <fieldText>Additional Details</fieldText>
+            <fieldType>InputField</fieldType>
+            <helpText>&lt;p&gt;Use this text to add business justification, for example, if you need 15 tables provide justification here.&lt;/p&gt;</helpText>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <validationRule>
+                <errorMessage>Enter text that’s up to 250 characters long.</errorMessage>
+                <formulaExpression>(LEN({!Additional_Details_c}) &lt;= 250)</formulaExpression>
+            </validationRule>
+        </fields>
+        <fields>
+            <name>Add_Attachment</name>
+            <extensionName>forceContent:fileUpload</extensionName>
+            <fieldText>Attachment</fieldText>
+            <fieldType>ComponentInstance</fieldType>
+            <inputParameters>
+                <name>label</name>
+                <value>
+                    <stringValue>Attachment</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>multiple</name>
+                <value>
+                    <booleanValue>true</booleanValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>title</name>
+                <value>
+                    <stringValue>Please include photos/videos to ensure correct information is relayed to the service vendor.</stringValue>
+                </value>
+            </inputParameters>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <storeOutputAutomatically>true</storeOutputAutomatically>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>attachment</name>
+            <fieldText>&lt;p&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Name of the File uploaded : {!Add_Attachment.fileNames}&lt;/span&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>and</conditionLogic>
+                <conditions>
+                    <leftValueReference>Add_Attachment.fileNames</leftValueReference>
+                    <operator>IsNull</operator>
+                    <rightValue>
+                        <booleanValue>false</booleanValue>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <nextOrFinishButtonLabel>Submit</nextOrFinishButtonLabel>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Users</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>category_value</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>sub_category_value</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

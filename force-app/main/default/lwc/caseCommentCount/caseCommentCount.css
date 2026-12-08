@@ -1,0 +1,18 @@
+.comment-count-wrapper {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+.comment-count-badge {
+    display: flex;
+    align-items: center;
+}
+
+.comment-count-icon {
+    margin-right: 0.5rem;
+}
+
+.comment-count-label {
+    font-weight: 600;
+}

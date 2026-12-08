@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+	<isExposed>true</isExposed>
+	<apiVersion>67.0</apiVersion>
+	 <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="objectName" type="String" label="1. Object Name" required="true"/>
+            <property name="fieldToReturn" type="String" label="2. Field To Return" required="true"/>
+            <property name="fieldToCompare" type="String" label="3. Field To Compare" required="true"/>
+            <property name="compareValue" type="String" label="4. Compare Value" required="true"/>
+            <property name="displayLabel" type="String" label="5. Display Label" required="true"/>
+            
+            <property name="displayValue" type="String" label="Output: Field Value" role="outputOnly"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>
